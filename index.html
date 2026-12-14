@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reusable Components | FSD-018</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+
+  <header class="header">
+    <h1>ServiceHub</h1>
+    <p>Reusable Frontend Components</p>
+  </header>
+
+  <main class="container">
+    <h2>Explore Services</h2>
+
+    <div id="alertContainer" aria-live="polite"></div>
+    <div id="loadingState" class="loading" hidden>
+      Loading services...
+    </div>
+
+    <div class="filters">
+      <input type="search" id="searchInput"
+        placeholder="Search services..." aria-label="Search services">
+
+      <select id="categoryFilter" aria-label="Filter by category">
+        <option value="all">All Categories</option>
+      </select>
+
+      <select id="sortSelect" aria-label="Sort services">
+        <option value="name-asc">Name: A to Z</option>
+        <option value="name-desc">Name: Z to A</option>
+        <option value="price-asc">Price: Low to High</option>
+        <option value="price-desc">Price: High to Low</option>
+        <option value="rating-desc">Highest Rating</option>
+      </select>
+
+      <button id="clearFilters" type="button">Clear Filters</button>
+    </div>
+
+    <p id="resultCount" aria-live="polite"></p>
+    <section id="serviceList" class="service-grid"
+      aria-label="Available services"></section>
+
+    <section id="emptyState" class="empty-state" hidden>
+      <h3>No services found!</h3>
+      <p>Try another search or clear your filters.</p>
+      <button id="emptyClearFilters" type="button">
+        Show All Services
+      </button>
+    </section>
+
+    <section class="feedback-section">
+      <h2>Contact Us</h2>
+      <form id="feedbackForm">
+        <input type="text" id="userName"
+          placeholder="Enter your name" required>
+        <textarea id="userMessage"
+          placeholder="Enter your message" required></textarea>
+        <button type="submit">Submit Feedback</button>
+      </form>
+      <div id="formFeedback" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>FSD-018 | Reusable Frontend Components Project</p>
+  </footer>
+
+</body>
+</html>
